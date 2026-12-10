@@ -1,0 +1,4 @@
+2026-12-10 01:14:28.078804 "C:\Users\Tuf Dash F15\AppData\Local\Programs\Python\Python315\python.exe" "c:/Users/Tuf Dash F15/fayllar/diary.py"
+[09.12.2026 18:40] Python dersinde fayllarla isledik2026-12-10 01:41:39.299455 "C:\Users\Tuf Dash F15\AppData\Local\Programs\Python\Python315\python.exe" "c:/Users/Tuf Dash F15/fayllar/censor.py"
+2026-12-10 01:41:46.840013 "C:\Users\Tuf Dash F15\AppData\Local\Programs\Python\Python315\python.exe" "c:/Users/Tuf Dash F15/fayllar/censor.py"
+2026-12-10 01:42:23.510660 "C:\Users\Tuf Dash F15\AppData\Local\Programs\Python\Python315\python.exe" "c:/Users/Tuf Dash F15/fayllar/censor.py"
